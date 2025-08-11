@@ -1,0 +1,24 @@
+.env
+
+# Ambiente Virtual do Python
+# Contém todas as bibliotecas instaladas, que podem ser recriadas com o `requirements.txt`.
+venv/
+/venv/
+
+# Cache e arquivos compilados do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Arquivos de configuração de IDEs e Editores
+.vscode/
+.idea/
+
+# Logs e bancos de dados locais
+*.log
+*.sqlite3
+
+# Arquivos de Sistema Operacional
+.DS_Store
+Thumbs.db
